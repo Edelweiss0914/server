@@ -310,7 +310,7 @@ curl http://<homepc-tailscale-ip>:<agent-port>/status
 **Backend Agent 수동 시작 (Windows):**
 
 ```powershell
-Set-Location D:\Project
+Set-Location E:\Project
 python deploy\backend\cheeze-backend-agent.py
 ```
 

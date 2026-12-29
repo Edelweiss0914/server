@@ -74,7 +74,7 @@ When modifying the admin page:
 Example:
 
 ```bash
-cd D:\Project\web
+cd E:\Project\web
 npx eslint src/components/admin/ServiceStatusGrid.tsx src/app/api/admin/status/route.ts src/app/api/control/services/route.ts
 ```
 

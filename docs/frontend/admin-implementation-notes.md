@@ -248,7 +248,7 @@ docker compose up -d --no-deps web
 
 | 항목 | 값 |
 |------|-----|
-| Git repo 소스 | `D:\Project\deploy\backend\cheeze-backend-agent.py` |
+| Git repo 소스 | `E:\Project\deploy\backend\cheeze-backend-agent.py` |
 | 실제 실행 경로 | `D:\Servers\Control\backend-agent\cheeze-backend-agent.py` |
 | 실행 방식 | `Start-Process python` (별도 Windows 서비스 없음) |
 

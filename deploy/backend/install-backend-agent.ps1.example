@@ -1,8 +1,8 @@
 $ErrorActionPreference = "Stop"
 
 $AppRoot     = "C:\ProgramData\CHEEZE\backend-agent"
-$AgentSource = "D:\Project\deploy\backend\cheeze-backend-agent.py"
-$ConfigSource= "D:\Project\deploy\backend\cheeze-backend-agent-config.example.json"
+$AgentSource = "E:\Project\deploy\backend\cheeze-backend-agent.py"
+$ConfigSource= "E:\Project\deploy\backend\cheeze-backend-agent-config.example.json"
 $AgentDst    = Join-Path $AppRoot "cheeze-backend-agent.py"
 $PythonExe   = "python"
 $TaskName    = "CHEEZE Backend Agent"

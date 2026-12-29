@@ -82,8 +82,8 @@ jobs:
         shell: powershell
         run: |
           Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
-          git config --global --add safe.directory D:/Project
-          Set-Location D:\Project
+          git config --global --add safe.directory E:/Project
+          Set-Location E:\Project
 
           git fetch origin main
           git pull origin main

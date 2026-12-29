@@ -171,7 +171,7 @@ systemctl restart cheeze-discord-bot
 
 ```powershell
 # Windows PC에서
-Set-Location D:\Project
+Set-Location E:\Project
 git pull origin main
 
 $dst     = "D:\Servers\Control\backend-agent\cheeze-backend-agent.py"
